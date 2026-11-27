@@ -1,0 +1,22 @@
+<%- include("partials/head", { title: "Nuevo usuario" }) %>
+
+<h2>Nuevo usuario</h2>
+
+<% if (error) { %>
+  <p class="error" role="alert"><%= error %></p>
+<% } %>
+
+<%# novalidate: la validación la hace el servidor (users.service), no el navegador %>
+<form method="post" action="/usuarios/nuevo" novalidate>
+  <label for="name">Nombre</label>
+  <input id="name" name="name" value="<%= values.name %>">
+
+  <label for="email">Email</label>
+  <input id="email" name="email" type="email" value="<%= values.email %>">
+
+  <button type="submit">Crear usuario</button>
+</form>
+
+<p><a href="/">Volver</a></p>
+
+<%- include("partials/foot") %>
