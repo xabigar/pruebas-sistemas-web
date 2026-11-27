@@ -1,4 +1,4 @@
-# backend-testing-lab (ejemplos resueltos)
+# Ejemplos de pruebas en sistemas web
 
 API REST de usuarios con Express, con unas páginas web mínimas (vistas EJS), probada en los tres niveles de
 la pirámide: **Jest** (unitarios), **Jest + SuperTest** (integración) y **Playwright** (end-to-end).
