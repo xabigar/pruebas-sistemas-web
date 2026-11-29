@@ -1,4 +1,4 @@
-// EJERCICIO 4 (resuelto): test de integración con SuperTest.
+// Test de integración con SuperTest.
 // Aquí NO hay mocks: cada petición atraviesa rutas, middleware, controlador, servicio y repositorio reales.
 const request = require("supertest");
 const app = require("../../src/app");
