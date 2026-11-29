@@ -1,6 +1,5 @@
 const { test, expect } = require('@playwright/test');
 
-// El mismo test que en la diapositiva «Un test con Playwright».
 test('me registro como usuario', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('link', { name: 'Nuevo usuario' }).click();
